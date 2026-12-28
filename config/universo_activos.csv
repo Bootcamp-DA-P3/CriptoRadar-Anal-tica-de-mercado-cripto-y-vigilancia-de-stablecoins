@@ -1,0 +1,26 @@
+﻿tipo,rol,simbolo,nombre,categoria,coingecko_id,yfinance_ticker,binance_symbol,defillama_id,mecanismo_peg,lanzamiento_aprox,motivo,por_verificar
+activo,mvp,BTC,Bitcoin,Moneda de red,bitcoin,BTC-USD,BTCUSDT,,,2009,Referencia del mercado: base de correlaciones y de la beta de los demás activos,Ranking del día
+activo,mvp,ETH,Ethereum,Contratos inteligentes,ethereum,ETH-USD,ETHUSDT,,,2015,Segunda referencia; donde viven la mayoría de stablecoins y de DeFi,Ranking del día
+activo,mvp,BNB,BNB,Token de exchange,binancecoin,BNB-USD,BNBUSDT,,,2017,Token de exchange: comportamiento distinto al de las redes puras,Ranking del día
+activo,mvp,XRP,XRP,Pagos,ripple,XRP-USD,XRPUSDT,,,2012,Perfil de pagos; historial largo y alta capitalización,Ranking del día
+activo,mvp,SOL,Solana,Contratos inteligentes,solana,SOL-USD,SOLUSDT,,,2020,Red de alta varianza: perfil «arriesgado»,Ranking del día
+activo,mvp,ADA,Cardano,Contratos inteligentes,cardano,ADA-USD,ADAUSDT,,,2017,Red intermedia; histórico que cubre ciclos alcista y bajista,Ranking del día
+activo,mvp,DOGE,Dogecoin,Memecoin,dogecoin,DOGE-USD,DOGEUSDT,,,2013,Varianza y picos extremos: contraste con BTC/ETH en PCA y clusters,Ranking del día
+activo,mvp,TRX,TRON,Infraestructura de pagos,tron,TRX-USD,TRXUSDT,,,2017,Red muy usada para mover stablecoins; volatilidad menor: perfil «ahorrador»,Ranking del día
+activo,mvp,AVAX,Avalanche,Contratos inteligentes,avalanche-2,AVAX-USD,AVAXUSDT,,,2020,Red de segunda línea; añade diversidad al clustering,Ranking del día (puede estar fuera del top 10)
+activo,mvp,LINK,Chainlink,Oráculos / DeFi,chainlink,LINK-USD,LINKUSDT,,,2017,Categoría DeFi distinta a las redes; histórico largo,Ranking del día (puede estar fuera del top 10)
+activo,ampliacion_opcional,DOT,Polkadot,Contratos inteligentes,polkadot,DOT-USD,DOTUSDT,,,2020,Solo si sobra tiempo: ampliar de 10 a 15 activos,Ticker y ranking
+activo,ampliacion_opcional,LTC,Litecoin,Moneda de red,litecoin,LTC-USD,LTCUSDT,,,2011,Solo si sobra tiempo,Ticker y ranking
+activo,ampliacion_opcional,BCH,Bitcoin Cash,Moneda de red,bitcoin-cash,BCH-USD,BCHUSDT,,,2017,Solo si sobra tiempo,Ticker y ranking
+activo,ampliacion_opcional,XLM,Stellar,Pagos,stellar,XLM-USD,XLMUSDT,,,2014,Solo si sobra tiempo,Ticker y ranking
+activo,ampliacion_opcional,ATOM,Cosmos,Contratos inteligentes,cosmos,ATOM-USD,ATOMUSDT,,,2019,Solo si sobra tiempo,Ticker y ranking
+stablecoin,nucleo,USDT,Tether,Stablecoin,tether,,,,fiat-backed,2014,Mayor stablecoin; caso moderado en mayo de 2022. No existe el par USDTUSDT en Binance,Rellenar desde /stablecoins de DefiLlama
+stablecoin,nucleo,USDC,USDC (Circle),Stablecoin,usd-coin,,USDCUSDT,,fiat-backed,2018,Caso central del backtesting: depeg de marzo de 2023 (cotiza contra USDT: proxy),Rellenar desde /stablecoins de DefiLlama
+stablecoin,nucleo,DAI,Dai (Sky / MakerDAO),Stablecoin,dai,,DAIUSDT,,crypto-backed,2017,Respaldada por cripto; afectada en marzo de 2023. Comprobar que el par sigue en Binance,Rellenar desde /stablecoins de DefiLlama
+stablecoin,nucleo,USDe,Ethena USDe,Stablecoin,ethena-usde,,USDEUSDT,,sintética (verificar clasificación),2024,Mecanismo distinto a las anteriores: añade diversidad al clustering. Histórico corto,Rellenar desde /stablecoins de DefiLlama
+stablecoin,nucleo,FDUSD,First Digital USD,Stablecoin,first-digital-usd,,FDUSDUSDT,,fiat-backed,2023,"Apareció ligeramente fuera del peg (0,995) en la prueba del 17/12",Rellenar desde /stablecoins de DefiLlama
+stablecoin,nucleo,PYUSD,PayPal USD,Stablecoin,paypal-usd,,,,fiat-backed,2023,Emisor tradicional (PayPal): contraste con emisores cripto. Histórico corto,Rellenar desde /stablecoins de DefiLlama
+stablecoin,caso_historico,UST,TerraUSD (Terra),Stablecoin,,,,,algorithmic,2020,Colapso definitivo de mayo de 2022. Solo si DefiLlama conserva su histórico,Rellenar desde /stablecoins de DefiLlama; comprobar que existe
+stablecoin,caso_demo,cgUSD,cgUSD,Stablecoin,,,,,,,"Fuera del peg (0,975) en la prueba del 17/12: material para la demo",Confirmar el día de la demo
+stablecoin,caso_demo,apxUSD,apxUSD,Stablecoin,,,,,,,"Fuera del peg (0,898) en la prueba del 17/12",Confirmar el día de la demo
+stablecoin,caso_demo,USDA,USDA,Stablecoin,,,,,,,"Fuera del peg (0,863) en la prueba del 17/12",Confirmar el día de la demo
