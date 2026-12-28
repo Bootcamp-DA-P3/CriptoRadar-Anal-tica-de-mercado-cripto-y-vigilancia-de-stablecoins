@@ -1,0 +1,4 @@
+fuente,clave,datos,cobertura,granularidad,limites,problemas,decision
+DefiLlama,No,"Precio, peg e histórico de stablecoins",Desde 2020-12-30,Diaria,Sin límite publicado,Casi la mitad de las stablecoins en USD sin precio; faltan 6 días,Stablecoins y depegs
+CoinGecko,No para probar; Demo para la ingesta,"Precio, capitalización y volumen",Últimos 365 días,Diaria,Sin clave: unas 5 llamadas/min; Demo: 10.000/mes,Histórico de solo 1 año,Capitalización y precio actual
+yfinance,No,OHLCV,BTC desde 2014-09-17,Diaria,Sin límite publicado,No es oficial de Yahoo; puede dejar de funcionar,Histórico OHLCV
